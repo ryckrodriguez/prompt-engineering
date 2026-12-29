@@ -1,4 +1,4 @@
-# Triagem de Chamados de Suporte
+# Triagem de Chamados de Suporte (Gemini Helium Medium)
 
 - **Versões:** v1 → v2
 - **Changelog:** Na v2, separei as regras fixas na mensagem de `system` e isolei o texto do cliente na mensagem de `user` para reforçar a hierarquia de instruções e evitar que o texto do cliente altere o formato ou a prioridade.
