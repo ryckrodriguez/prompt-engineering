@@ -1,4 +1,4 @@
-# Antes e Depois — Trade-off do Contexto
+# Antes e Depois — Trade-off do Contexto (Gemini Helium Medium)
 
 ## Antes (prompt longo)
 
